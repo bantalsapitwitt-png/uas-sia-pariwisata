@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#FA6B3C"          # Kuning Matahari / Oranye (untuk tombol/aktif)
+backgroundColor = "#F8F9FA"       # Putih Bersih / Latar Belakang Utama
+secondaryBackgroundColor = "#EED2AD" # Cokelat Pasir / Krem (untuk sidebar/kontainer)
+textColor = "#2C4C5C"             # Biru Laut Gelap (untuk teks utama)
+font = "sans serif"
